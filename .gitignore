@@ -1,0 +1,15 @@
+# Ignore .env file with secrets
+.env
+
+# macOS system files
+.DS_Store
+
+# Xcode build files
+build/
+DerivedData/
+*.xcworkspace
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+
+# Logs
+*.log
